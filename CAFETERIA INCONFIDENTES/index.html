@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inconfidentes Cafeteria</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+
+    <div class="logo">
+        <h2>☕ Inconfidentes Cafeteria</h2>
+    </div>
+
+    <nav>
+
+        <a href="index.html">Home</a>
+        <a href="quem-somos.html">Quem Somos</a>
+        <a href="cardapio.html">Cardápio</a>
+        <a href="contato.html">Contato</a>
+        <a href="conta.html">Minha Conta</a>
+
+    </nav>
+
+</header>
+
+<section class="banner">
+
+    <h1>Bem-vindo à Inconfidentes Cafeteria</h1>
+
+    <p>O melhor café da cidade.</p>
+
+    <button onclick="verCardapio()">Ver Cardápio</button>
+
+</section>
+
+<section class="destaques">
+
+<h2>Mais Vendidos</h2>
+
+<div class="cards">
+
+    <div class="card">
+
+        <img src="imagem/capuccino.jpg" alt="Café">
+
+        <h3>Cappuccino</h3>
+
+        <p>R$ 13,00</p>
+
+        <button onclick="adicionarCarrinho('Cappuccino',13)">
+            Adicionar
+        </button>
+
+    </div>
+
+    <div class="card">
+
+        <img src="imagem/cafegelado.jpg" alt="Pão de queijo">
+
+        <h3>Café Gelado</h3>
+
+        <p>R$ 10,00</p>
+
+        <button onclick="adicionarCarrinho('Pão de Queijo',6)">
+            Adicionar
+        </button>
+
+    </div>
+
+    <div class="card">
+
+        <img src="imagem/paodequeijorecheado.jpg" alt="Cookie">
+
+        <h3>Pão de Queijo Recheado goiabada
+        </h3>
+
+        <p>R$ 6,00</p>
+
+        <button onclick="adicionarCarrinho('Cookie',8)">
+            Adicionar
+        </button>
+
+    </div>
+
+</div>
+
+</section>
+
+<footer>
+
+    <p>© 2026 Cafeteria Inconfidentes</p>
+    <p>Onde estamos</p>
+    <p>Rua das Araucárias,245 - centro vila do Café - CEP 00000-000</p>
+
+</footer>
+
+<script src="app.js"></script>
+<script src="carrinho.js"></script>
+
+</body>
+</html>
